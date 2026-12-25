@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/kadarimahesh2007-arch/mediasaver-updates/releases/download/v2.1/MediaSaver.apk",
-  "notes": "Smoother downloads update\nScrollable and movable quality box, Download completed message, real file names, audio language picker, 1440p and 4K, YouTube and Instagram cards."
+  "versionCode": 4,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/kadarimahesh2007-arch/mediasaver-updates/releases/download/v2.2/MediaSaver.apk",
+  "notes": "Background downloads, audio only, Instagram, new download card and wallpaper."
 }
